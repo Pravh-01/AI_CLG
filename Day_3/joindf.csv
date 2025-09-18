@@ -1,0 +1,10 @@
+,CustomerIDCutomerID,Name,Age,Email,OrderID,CustomerID,Product,Amount,OrderDate
+0,1,Alice,25.0,alice@example.com,102,2,Phone,800.0,2023-10-02
+1,2,Bob,30.0,bob@example.com,103,2,Tablet,500.0,
+2,3,Charlie,,,104,2,Monitor,300.0,2023-10-04
+3,4,David,45.0,david@example.com,105,5,Keyboard,50.0,2023-10-05
+4,5,Eva,28.0,eva@example.com,106,3,Mouse,20.0,2023-10-06
+5,6,Frank,,frank@example.com,107,7,Printer,200.0,2023-10-07
+6,7,Grace,35.0,grace@example.com,108,3,Headphones,150.0,
+7,8,Henry,40.0,,109,9,,,2023-10-09
+8,9,Ivy,22.0,ivy@example.com,110,10,Charger,30.0,2023-10-10
